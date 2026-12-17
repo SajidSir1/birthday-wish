@@ -7,7 +7,7 @@ function createHeart() {
     const heart = document.createElement("span");
 
     heart.className = "heart";
-    heart.textContent = Math.random() > 0.5 ? "Rajiya🎀" : "Besti";
+    heart.textContent = Math.random() > 0.5 ? "Rajiya🎀" : "Cutie💖";
 
 heart.style.fontSize = (17 + Math.random() * 10) + "px";
 heart.style.fontWeight = "600";
